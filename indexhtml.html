@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  
+  <title>Kevin Thomas | Portfolio</title>
+
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  
+  <header id="home">
+    <div class="header-inner">
+      <div class="header-text">
+
+        
+        <h1 class="Kevin Thomas"></h1>
+
+        
+        <p class="Data Analyst"></p>
+
+      </div>
+      <div class="header-decoration" aria-hidden="true">
+        <span class="deco-line"></span>
+        <span class="deco-dot"></span>
+      </div>
+    </div>
+  </header>
+
+  
+  <nav id="navbar">
+    <div class="nav-inner">
+      
+      <a href="#home" class="nav-logo"></a>
+
+      <button class="nav-toggle" aria-label="Toggle navigation" onclick="toggleNav()">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home"     class="nav-link">Home</a></li>
+        <li><a href="#about"    class="nav-link">About</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact"  class="nav-link">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  
+  <main>
+
+   
+    <section class="section" id="hobby">
+      <div class="section-inner">
+        <span class="section-label">Home</span>
+
+        
+        <h2 class="section-title">My Hobby: <em>Watching Movies</em></h2>
+
+        
+        <p class="hobby-para">
+         I love watching movies. Watching movies as a hobby is a relaxing and enjoyable activity where people watch films for 
+          entertainment, inspiration, and personal enjoyment. 
+          It allows individuals to explore different stories, cultures, emotions, and ideas from around the world.
+        </p>
+
+        
+        <ol class="hobby-list">
+          <li>Stress relief: Movies help people relax and escape from daily worries.</li>
+          <li>Improves creativity and imagination: Watching different stories and visuals inspires new ideas and perspectives.</li>
+          <li>Enhances emotional understanding: Movies help people understand different emotions, cultures, and human experiences.</li>
+        </ol>
+      </div>
+    </section>
+
+    
+    <section class="section section--alt" id="about">
+      <div class="section-inner">
+        <span class="section-label">About</span>
+
+        
+        <h2 class="section-title">Hello, I'm <em>Kevin Thomas</em></h2>
+
+        
+        <p class="about-bio">
+          I am a data analyst aspirant with a strong interest in watching movies as a hobby. 
+          This hobby not only helps me relax but also improves my ability to observe patterns, understand different perspectives, and think analytically.
+           Watching movies has enhanced my attention to detail and storytelling awareness, which are valuable skills in data analysis for interpreting trends and presenting meaningful insights. 
+           It also strengthens my curiosity and critical thinking, motivating me to explore data deeply and communicate findings in a clear and engaging way.
+
+        </p>
+
+        
+        <div class="skills-grid">
+          <span class="skill-tag">power bi</span>
+          <span class="skill-tag">tableau</span>
+          <span class="skill-tag">excel</span>
+          <span class="skill-tag">Python</span>
+          <span class="skill-tag">power point</span>
+          <span class="skill-tag">Git & GitHub</span>
+        </div>
+      </div>
+    </section>
+
+   
+    <section class="section" id="projects">
+      <div class="section-inner">
+        <span class="section-label">Projects</span>
+        <h2 class="section-title">Selected <em>Work</em></h2>
+
+        <div class="projects-grid">
+
+          
+          <article class="project-card">
+            <div class="project-number">01</div>
+            <h3 class="project-title">CRIME RATE ANALYSIS</h3>
+            <p class="project-desc">
+              This project analyzes the crime rate of india of the last 5 years.
+            </p>
+            <div class="project-links">
+              
+              <a href="#" class="btn" target="_blank" rel="noopener">Live Demo1</a>
+              
+              <a href="#" class="btn btn--outline" target="_blank" rel="noopener">GitHub1</a>
+            </div>
+          </article>
+
+          
+          <article class="project-card">
+            <div class="project-number">02</div>
+            <h3 class="project-title">RISE IN USE OF SOCIAL MEDIA</h3>
+            <p class="project-desc">
+              This project analyzes the increase in the use of social media amoungst teenagers.
+            </p>
+            <div class="project-links">
+              
+              <a href="#" class="btn" target="_blank" rel="noopener">Live Demo2</a>
+              
+              <a href="#" class="btn btn--outline" target="_blank" rel="noopener">GitHub2</a>
+            </div>
+          </article>
+
+          
+          <article class="project-card">
+            <div class="project-number">03</div>
+            <h3 class="project-title">AI AGENTS</h3>
+            <p class="project-desc">
+               this project anazyses the rize in the use of ai agents.
+            </p>
+            <div class="project-links">
+              
+              <a href="#" class="btn" target="_blank" rel="noopener">Live Demo</a>
+              
+              <a href="#" class="btn btn--outline" target="_blank" rel="noopener">GitHub</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    
+    <section class="section section--alt" id="contact">
+      <div class="section-inner">
+        <span class="section-label">Contact</span>
+        <h2 class="section-title">Get In <em>Touch</em></h2>
+        <p class="contact-intro">
+          Have a project in mind or just want to say hello? Fill out the form below and I'll get back to you.
+        </p>
+
+        <form class="contact-form" action="#" method="POST">
+
+          
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your full name" required />
+          </div>
+
+          
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="your@email.com" required />
+          </div>
+
+          
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Write your message here…" required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn--submit">Send Message</button>
+
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  
+  <footer id="footer">
+    <div class="footer-inner">
+
+      
+      <p class="footer-name">Kevin Thomas</p>
+
+      <div class="footer-links">
+        
+        <a href="#" class="footer-link" target="_blank" rel="noopener" aria-label="LinkedIn">
+          
+          <svg xmlns="https://www.linkedin.com/in/kevin-thomas-529ba0317/" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+            <rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/>
+          </svg>
+          LinkedIn
+        </a>
+
+        
+        <a href="#" class="footer-link" target="_blank" rel="noopener" aria-label="GitHub">
+          
+          <svg xmlns="https://github.com/kevinthomas2008-dev" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+          </svg>
+          GitHub
+        </a>
+
+        
+      </div>
+
+      
+      <p class="footer-copy">&copy; <span id="year"></span> .Kevin Thomas All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    
+    function toggleNav() {
+      document.getElementById('navLinks').classList.toggle('open');
+    }
+
+    
+    const sections = document.querySelectorAll('section, header');
+    const navLinks = document.querySelectorAll('.nav-link');
+
+    window.addEventListener('scroll', () => {
+      
+      const nav = document.getElementById('navbar');
+      nav.classList.toggle('scrolled', window.scrollY > 60);
+
+      
+      let current = '';
+      sections.forEach(sec => {
+        if (window.scrollY >= sec.offsetTop - 100) current = sec.id;
+      });
+      navLinks.forEach(link => {
+        link.classList.remove('active');
+        if (link.getAttribute('href') === '#' + current) link.classList.add('active');
+      });
+    });
+  </script>
+
+</body>
+</html>
